@@ -105,7 +105,7 @@ az network nsg create `
     --output none
 ```
 
-// ...existing code...
+ 
 ### Azure VPN ###
 
 Next we setup the Azure VPN. A Site-to-Site (S2S) VPN creates an encrypted IPSec/IKE tunnel between Azure and your on-premises network. This requires three Azure resources working together:
@@ -248,7 +248,7 @@ Configure your on-prem VPN device with these settings:
 > **Reference**: [Download VPN Device Config Scripts](https://learn.microsoft.com/azure/vpn-gateway/vpn-gateway-download-vpndevicescript)
 
 
-// ...existing code...
+ 
 ### Private DNS Zone ###
 
 Azure Private DNS Zones provide name resolution for resources within your VNet without exposing DNS queries to the public internet. For Private Endpoints, Azure automatically creates DNS records in a special `privatelink` zone that resolves the storage account FQDN to its private IP.
